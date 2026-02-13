@@ -1,0 +1,5 @@
+{
+  "name": "VoltFlow - CCS-2 & OCPP 1.6 Simulator",
+  "description": "A high-fidelity simulator for EV Charging Stations using CCS-2 physical interface concepts and the OCPP 1.6 communication protocol. Monitor real-time JSON message exchanges and charging telemetry.",
+  "requestFramePermissions": []
+}
